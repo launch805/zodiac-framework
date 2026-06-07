@@ -1,0 +1,3 @@
+# Owner identity. Filled in once, on first activation, then left alone.
+# Leo reads first_name here and uses it to address you by name everywhere.
+first_name: YOUR_FIRST_NAME

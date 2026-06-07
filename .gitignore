@@ -1,0 +1,12 @@
+# Derived and local files, never the canonical source
+*.db
+*.sqlite
+.env
+.env.*
+
+# Editor and OS noise
+.obsidian/
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/
